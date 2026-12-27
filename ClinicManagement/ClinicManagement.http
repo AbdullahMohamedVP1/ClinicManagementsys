@@ -1,0 +1,13 @@
+@ClinicManagement_HostAddress = http://localhost:5048/api
+
+GET {{ClinicManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+#browser , swagger , postman , http
+
+# POST {{ClinicManagement_HostAddress}}/clinics
+# Content-Type : application/json
+# {
+#   "name" :"Smile clinic"
+# }
